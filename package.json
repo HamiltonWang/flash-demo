@@ -24,7 +24,7 @@
         "iota.flash.js": "github:iotaledger/iota.flash.js",
         "iota.lib.js": "l3wi/iota.lib.js",
         "isomorphic-fetch": "^2.2.1",
-        "next": "^3.2.2",
+        "next": "^15.5.29",
         "next-routes": "^1.2.0",
         "peer": "^0.2.8",
         "peerjs": "^0.3.14",
